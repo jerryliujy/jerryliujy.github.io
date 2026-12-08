@@ -67,6 +67,10 @@
     main {width:auto;min-width:0;margin:0;padding:0}.about {padding:0 0 48px;margin:0 0 44px;border-bottom:1px solid #dfe7ed}.section-kicker {font-size:.72rem;letter-spacing:.16em;font-weight:750;color:#387dab;margin:0 0 10px}.about h2,section h2 {font-family:Georgia,serif;font-weight:normal;letter-spacing:-.025em;font-size:2rem;line-height:1.2;text-transform:none;color:#172c41;margin:0 0 20px}.about .bio {color:#48596a;font-size:1rem;line-height:1.75;margin:0 0 12px}
     .publication,.publication + .publication {display:grid;grid-template-columns:245px minmax(0,1fr);align-items:start;gap:26px;padding:25px 0;margin:0;border:0;border-top:1px solid #e3e9ee;border-radius:0;box-shadow:none;background:none}.paper-figure img{border:1px solid #e2eaf0;border-radius:5px;box-shadow:none}.paper-title{font-size:1.08rem;line-height:1.4;letter-spacing:0}.paper-title a{color:#1b537b}.paper-description{margin:9px 0;font-size:.9rem}.authors,.venue{font-size:.87rem}.publication p:last-child{margin-bottom:0}footer{margin-top:30px}
     @media(max-width:760px){.academic-layout{display:block;padding:35px 20px}.profile{position:static;border-bottom:1px solid #dfe7ed;margin-bottom:35px;padding-bottom:20px}.profile-mark{width:65px;height:65px;margin-bottom:15px}.profile-nav{display:flex;flex-wrap:wrap;gap:18px}.profile .links{margin:15px 0}.about{padding-bottom:24px;margin-bottom:30px}.publication,.publication + .publication{grid-template-columns:1fr;gap:14px;padding:20px 0}.paper-figure{max-width:450px}}
+    .publication .publication-links { display:flex; flex-wrap:wrap; gap:6px; margin:9px 0; }
+    .publication-links a { display:inline-block; padding:3px 10px; border:1px solid #cedee9; border-radius:5px; color:#245578; font-size:.85rem; }
+    .publication-links a[href*="github.com"] { background:#e9f3fa; border-color:#a5c8e1; }
+    .publication-links a:hover { text-decoration:underline; }
   </style>
 </head>
 <body>
@@ -106,8 +110,8 @@
           <h3 class="paper-title"><a href="https://arxiv.org/abs/2611.16872">ACE-CaP-0: Real-World Code-as-Policies in the Era of Experience</a></h3>
           <p class="authors">ACE-CaP Team · <strong>Jingyuan Liu, contributor</strong></p>
           <p class="venue">arXiv preprint arXiv:2611.16872, 2026</p>
+          <p class="publication-links"><a href="https://arxiv.org/abs/2611.16872">Paper</a> <a href="https://acerobotics2025.github.io/ACE-CaP/">Project</a></p>
           <p class="paper-description">ACE-CaP-0 combines demonstrations on request and simulation on demand to develop reusable robot programs for real-world manipulation.</p>
-          <p><a href="https://arxiv.org/abs/2611.16872">Paper</a> · <a href="https://acerobotics2025.github.io/ACE-CaP/">Project</a></p>
         </div>
       </article>
       <article class="publication">
@@ -120,8 +124,8 @@
           <h3 class="paper-title"><a href="https://wrist-video-policy.github.io/">Wrist-Camera Video Diffusion as Generalizable Robot Policies</a></h3>
           <p class="authors"><strong>Jingyuan Liu</strong>, Yongwei Chen, Yishan Yang, Zexin He, Xingang Pan, Zhi Hou</p>
           <p class="venue">arXiv preprint arXiv:2611.31079, 2026</p>
+          <p class="publication-links"><a href="https://arxiv.org/abs/2611.31079">Paper</a> <a href="https://wrist-video-policy.github.io/">Project</a> <a href="https://github.com/jerryliujy/wrist-video-policy">Code</a></p>
           <p class="paper-description">Wrist Video Policy combines future wrist-view prediction with 3D geometric motion estimation to execute manipulation tasks across robot embodiments. Model stitching estimates wrist-camera motion directly from predicted video latents.</p>
-          <p><a href="https://arxiv.org/abs/2611.31079">Paper</a> · <a href="https://wrist-video-policy.github.io/">Project</a> · <a href="https://github.com/jerryliujy/wrist-video-policy">Code</a></p>
         </div>
       </article>
       <article class="publication">
@@ -134,7 +138,7 @@
           <h3 class="paper-title">ReAP: From Visual Failure Recognition to Action-Conditioned Risk Prediction for Runtime Failure Monitoring</h3>
           <p class="authors"><strong>Jingyuan Liu</strong>, Yunpeng Qing, Changxu Wei, Zhi Hou</p>
           <p class="venue">arXiv preprint arXiv:2610.16309, 2026</p>
-          <p><a href="https://arxiv.org/abs/2610.16309">Paper</a> · <a href="https://github.com/jerryliujy/ReAP">Code</a></p>
+          <p class="publication-links"><a href="https://arxiv.org/abs/2610.16309">Paper</a> <a href="https://github.com/jerryliujy/ReAP">Code</a></p>
           <p class="paper-description">ReAP is a policy-decoupled runtime monitoring framework that combines visual failure detection with action-conditioned future-risk prediction in a failure-relevant latent space.</p>
         </div>
       </article>
@@ -146,8 +150,8 @@
           <h3 class="paper-title"><a href="https://arxiv.org/abs/2607.04426">ACE-Brain-0.5: A Unified Embodied Foundation Model for Physical Agentic AI</a></h3>
           <p class="authors"><strong>ACE-Brain Team</strong></p>
           <p class="venue">arXiv preprint arXiv:2607.04426, 2026</p>
+          <p class="publication-links"><a href="https://arxiv.org/abs/2607.04426">Paper</a> <a href="https://github.com/DAXIAORobotics/ACE-Brain-0.5">Code</a></p>
           <p class="paper-description">ACE-Brain-0.5 develops a unified foundation model for physical agentic AI, bringing perception, reasoning, action, feedback, and self-improvement into one embodied system.</p>
-          <p><a href="https://arxiv.org/abs/2607.04426">Paper</a> · <a href="https://github.com/DAXIAORobotics/ACE-Brain-0.5">Code</a></p>
         </div>
       </article>
     </section>
